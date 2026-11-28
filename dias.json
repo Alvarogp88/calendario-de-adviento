@@ -1,5 +1,5 @@
 {
-  "_instrucciones": "Cambia los textos de cada día. 'imagen' (opcional) es una ruta como ./img/foto1.jpg. 'enlace' (opcional) es una URL, por ejemplo una canción de Spotify, y 'textoEnlace' el texto del botón.",
+  "_instrucciones": "Rellena los huecos {{ASÍ}} con vuestros detalles. 'imagen' (opcional) es una ruta como ./img/foto1.jpg. 'enlace' (opcional) es una URL, por ejemplo una canción de Spotify, y 'textoEnlace' el texto del botón.",
   "anio": 2026,
   "titulo": "Para ti, mi amor",
   "subtitulo": "Una sorpresa cada día hasta Navidad",
@@ -7,101 +7,107 @@
   "dias": {
     "1": {
       "titulo": "Empieza la cuenta atrás",
-      "mensaje": "[ESCRIBE AQUÍ] Un mensaje bonito para empezar el mes juntos."
+      "mensaje": "Hola, {{APODO}}. Durante 24 días vas a abrir una sorpresa cada mañana. Hoy solo quiero decirte una cosa: eres lo mejor que me ha pasado. Prepárate, que esto acaba de empezar."
     },
     "2": {
-      "titulo": "Un recuerdo",
-      "mensaje": "[ESCRIBE AQUÍ] Cuéntale un recuerdo vuestro que te haga sonreír."
+      "titulo": "Cupón: desayuno en la cama",
+      "mensaje": "Este cupón vale por un desayuno en la cama, preparado por mí, el día que tú elijas. Incluye {{SU_DESAYUNO_FAVORITO}} y cero prisas."
     },
     "3": {
-      "titulo": "Vale por…",
-      "mensaje": "[ESCRIBE AQUÍ] Vale por un desayuno en la cama."
-    },
-    "4": {
       "titulo": "Nuestra canción",
-      "mensaje": "[ESCRIBE AQUÍ] Una canción que os recuerde a los dos.",
+      "mensaje": "Hoy toca darle al play: «{{NUESTRA_CANCION}}». Cada vez que la escucho me acuerdo de {{MOMENTO_DE_LA_CANCION}}.",
       "enlace": "https://open.spotify.com/",
       "textoEnlace": "Escuchar nuestra canción"
     },
+    "4": {
+      "titulo": "Reto: una foto de hoy",
+      "mensaje": "Mándame una foto de algo que te haga sonreír hoy. Yo te mando otra. Al final de diciembre tendremos un álbum solo nuestro."
+    },
     "5": {
-      "titulo": "Lo que más me gusta de ti",
-      "mensaje": "[ESCRIBE AQUÍ] Una cosa que te encanta de ella."
+      "titulo": "El día que nos conocimos",
+      "mensaje": "¿Te acuerdas de {{COMO_NOS_CONOCIMOS}}? Yo sí, con todo detalle. Ese día no sabía lo que venía, y menos mal que vino."
     },
     "6": {
-      "titulo": "Plan sorpresa",
-      "mensaje": "[ESCRIBE AQUÍ] Una pista del plan de hoy."
+      "titulo": "Pista 1 de 4",
+      "mensaje": "Algo especial te espera el día 24. Primera pista: {{PISTA_1}}. Guárdala, que vas a necesitar las cuatro."
     },
     "7": {
-      "titulo": "Una foto",
-      "mensaje": "[ESCRIBE AQUÍ] Pon una foto vuestra en la carpeta img/ y escribe su nombre en \"imagen\"."
+      "titulo": "Cupón: tú eliges la peli",
+      "mensaje": "Vale por una noche de peli donde tú eliges, sin quejas ni vetos por mi parte. Las palomitas corren de mi cuenta."
     },
     "8": {
-      "titulo": "Vale por…",
-      "mensaje": "[ESCRIBE AQUÍ] Vale por una peli elegida por ti, con manta y palomitas."
+      "titulo": "Cosas que me encantan de ti (I)",
+      "mensaje": "Me encanta {{COSA_QUE_ME_ENCANTA_1}}, me encanta {{COSA_QUE_ME_ENCANTA_2}} y me encanta cómo {{COSA_QUE_ME_ENCANTA_3}}. Y esto es solo la primera parte."
     },
     "9": {
-      "titulo": "Gracias",
-      "mensaje": "[ESCRIBE AQUÍ] Algo por lo que le das las gracias."
+      "titulo": "Reto: cuéntame un recuerdo",
+      "mensaje": "Hoy te toca a ti: escríbeme tu recuerdo favorito de nosotros. Esta noche te cuento el mío."
     },
     "10": {
-      "titulo": "Un poema",
-      "mensaje": "[ESCRIBE AQUÍ] Unos versos para ella."
+      "titulo": "Una canción que me recuerda a ti",
+      "mensaje": "«{{CANCION_QUE_ME_RECUERDA_A_TI}}». No es nuestra canción oficial, pero cada vez que suena pienso en ti.",
+      "enlace": "https://open.spotify.com/",
+      "textoEnlace": "Escuchar tu canción"
     },
     "11": {
-      "titulo": "Busca en…",
-      "mensaje": "[ESCRIBE AQUÍ] Una pista para encontrar un regalito escondido en casa."
+      "titulo": "Cupón: masaje",
+      "mensaje": "Vale por un masaje de 20 minutos, canjeable cuando estés cansada. Sin fecha de caducidad."
     },
     "12": {
-      "titulo": "Nuestro primer…",
-      "mensaje": "[ESCRIBE AQUÍ] Recuerda vuestra primera cita, viaje o beso."
+      "titulo": "Pista 2 de 4",
+      "mensaje": "Ya vamos por la mitad. Segunda pista: {{PISTA_2}}. ¿Empiezas a sospechar algo?"
     },
     "13": {
-      "titulo": "Vale por…",
-      "mensaje": "[ESCRIBE AQUÍ] Vale por un masaje de 20 minutos."
+      "titulo": "Nuestro mejor viaje",
+      "mensaje": "Todavía pienso en {{VIAJE_O_ESCAPADA_FAVORITA}}. Lo mejor no fue el sitio, fue ir contigo. Me debes muchos más viajes así."
     },
     "14": {
-      "titulo": "Un sueño juntos",
-      "mensaje": "[ESCRIBE AQUÍ] Un viaje o plan que os gustaría hacer."
+      "titulo": "Reto: plan sin pantallas",
+      "mensaje": "Esta noche, una hora sin móviles. Solo tú, yo y {{PLAN_SIN_PANTALLAS}}. Quien mire el móvil primero, friega los platos."
     },
     "15": {
-      "titulo": "Mitad del camino",
-      "mensaje": "[ESCRIBE AQUÍ] Ya vamos por la mitad, un mensaje para animarla."
+      "titulo": "Cupón: cena sorpresa",
+      "mensaje": "Vale por una cena en {{SU_RESTAURANTE_O_COMIDA_FAVORITA}}. Tú solo elige el día; yo me encargo del resto."
     },
     "16": {
-      "titulo": "Receta",
-      "mensaje": "[ESCRIBE AQUÍ] Hoy cocinamos juntos esta receta."
+      "titulo": "Cosas que me encantan de ti (II)",
+      "mensaje": "Segunda parte: me encanta {{COSA_QUE_ME_ENCANTA_4}}, me encanta {{COSA_QUE_ME_ENCANTA_5}} y me encanta que me aguantes cuando {{DEFECTO_MIO_CON_HUMOR}}."
     },
     "17": {
-      "titulo": "Una foto",
-      "mensaje": "[ESCRIBE AQUÍ] Otra foto especial."
+      "titulo": "Canción para bailar en la cocina",
+      "mensaje": "Pon «{{CANCION_PARA_BAILAR}}» y baila conmigo, aunque sea en pijama y en la cocina. No acepto un no por respuesta.",
+      "enlace": "https://open.spotify.com/",
+      "textoEnlace": "A bailar"
     },
     "18": {
-      "titulo": "Vale por…",
-      "mensaje": "[ESCRIBE AQUÍ] Vale por un día sin fregar platos."
+      "titulo": "Pista 3 de 4",
+      "mensaje": "Tercera pista: {{PISTA_3}}. Solo queda una. Intenta adivinarlo, pero no te diré si aciertas."
     },
     "19": {
-      "titulo": "Te admiro porque…",
-      "mensaje": "[ESCRIBE AQUÍ] Algo que admiras de ella."
+      "titulo": "Reto: tres deseos para 2027",
+      "mensaje": "Escribe tres cosas que quieres que hagamos juntos en 2027. Yo escribo las mías y las comparamos en Nochevieja."
     },
     "20": {
-      "titulo": "Cita",
-      "mensaje": "[ESCRIBE AQUÍ] Prepárate, que esta noche salimos."
+      "titulo": "Cupón: me libro de una tarea",
+      "mensaje": "Vale por librarte de una tarea que odies ({{TAREA_QUE_ODIA}}, por ejemplo). Yo me encargo, sin rechistar."
     },
     "21": {
-      "titulo": "Nuestra lista",
-      "mensaje": "[ESCRIBE AQUÍ] 5 cosas que quieres hacer con ella el año que viene."
+      "titulo": "Lo que más admiro de ti",
+      "mensaje": "Admiro mucho {{ALGO_QUE_ADMIRAS_DE_ELLA}}. A veces no te lo digo lo suficiente, así que hoy te lo dejo por escrito."
     },
     "22": {
-      "titulo": "Casi está",
-      "mensaje": "[ESCRIBE AQUÍ] Un mensaje dulce, que ya queda muy poco."
+      "titulo": "Una lista hecha para ti",
+      "mensaje": "Te he preparado una lista con canciones que me recuerdan a nosotros: {{ENLACE_PLAYLIST}}. Ponla mientras te arreglas.",
+      "enlace": "https://open.spotify.com/",
+      "textoEnlace": "Abrir la lista"
     },
     "23": {
-      "titulo": "Mañana…",
-      "mensaje": "[ESCRIBE AQUÍ] Una pista de la gran sorpresa final."
+      "titulo": "Pista 4 de 4",
+      "mensaje": "Última pista: {{PISTA_4}}. Mañana se resuelve todo. Duerme bien, que mañana es el gran día."
     },
     "24": {
-      "titulo": "Feliz Nochebuena",
-      "mensaje": "[ESCRIBE AQUÍ] La carta más especial de todas."
+      "titulo": "Feliz Nochebuena, {{APODO}}",
+      "mensaje": "Lo has conseguido: 24 días, 24 sorpresas. Tu regalo final está en {{DONDE_ESTA_EL_REGALO_FINAL}}. Gracias por hacer que cada día del año sea un poco como este. Te quiero."
     }
   }
 }
