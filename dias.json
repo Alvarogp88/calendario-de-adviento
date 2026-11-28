@@ -1,0 +1,107 @@
+{
+  "_instrucciones": "Cambia los textos de cada día. 'imagen' (opcional) es una ruta como ./img/foto1.jpg. 'enlace' (opcional) es una URL, por ejemplo una canción de Spotify, y 'textoEnlace' el texto del botón.",
+  "anio": 2026,
+  "titulo": "Para ti, mi amor",
+  "subtitulo": "Una sorpresa cada día hasta Navidad",
+  "firma": "Con todo mi cariño ❤",
+  "dias": {
+    "1": {
+      "titulo": "Empieza la cuenta atrás",
+      "mensaje": "[ESCRIBE AQUÍ] Un mensaje bonito para empezar el mes juntos."
+    },
+    "2": {
+      "titulo": "Un recuerdo",
+      "mensaje": "[ESCRIBE AQUÍ] Cuéntale un recuerdo vuestro que te haga sonreír."
+    },
+    "3": {
+      "titulo": "Vale por…",
+      "mensaje": "[ESCRIBE AQUÍ] Vale por un desayuno en la cama."
+    },
+    "4": {
+      "titulo": "Nuestra canción",
+      "mensaje": "[ESCRIBE AQUÍ] Una canción que os recuerde a los dos.",
+      "enlace": "https://open.spotify.com/",
+      "textoEnlace": "Escuchar nuestra canción"
+    },
+    "5": {
+      "titulo": "Lo que más me gusta de ti",
+      "mensaje": "[ESCRIBE AQUÍ] Una cosa que te encanta de ella."
+    },
+    "6": {
+      "titulo": "Plan sorpresa",
+      "mensaje": "[ESCRIBE AQUÍ] Una pista del plan de hoy."
+    },
+    "7": {
+      "titulo": "Una foto",
+      "mensaje": "[ESCRIBE AQUÍ] Pon una foto vuestra en la carpeta img/ y escribe su nombre en \"imagen\"."
+    },
+    "8": {
+      "titulo": "Vale por…",
+      "mensaje": "[ESCRIBE AQUÍ] Vale por una peli elegida por ti, con manta y palomitas."
+    },
+    "9": {
+      "titulo": "Gracias",
+      "mensaje": "[ESCRIBE AQUÍ] Algo por lo que le das las gracias."
+    },
+    "10": {
+      "titulo": "Un poema",
+      "mensaje": "[ESCRIBE AQUÍ] Unos versos para ella."
+    },
+    "11": {
+      "titulo": "Busca en…",
+      "mensaje": "[ESCRIBE AQUÍ] Una pista para encontrar un regalito escondido en casa."
+    },
+    "12": {
+      "titulo": "Nuestro primer…",
+      "mensaje": "[ESCRIBE AQUÍ] Recuerda vuestra primera cita, viaje o beso."
+    },
+    "13": {
+      "titulo": "Vale por…",
+      "mensaje": "[ESCRIBE AQUÍ] Vale por un masaje de 20 minutos."
+    },
+    "14": {
+      "titulo": "Un sueño juntos",
+      "mensaje": "[ESCRIBE AQUÍ] Un viaje o plan que os gustaría hacer."
+    },
+    "15": {
+      "titulo": "Mitad del camino",
+      "mensaje": "[ESCRIBE AQUÍ] Ya vamos por la mitad, un mensaje para animarla."
+    },
+    "16": {
+      "titulo": "Receta",
+      "mensaje": "[ESCRIBE AQUÍ] Hoy cocinamos juntos esta receta."
+    },
+    "17": {
+      "titulo": "Una foto",
+      "mensaje": "[ESCRIBE AQUÍ] Otra foto especial."
+    },
+    "18": {
+      "titulo": "Vale por…",
+      "mensaje": "[ESCRIBE AQUÍ] Vale por un día sin fregar platos."
+    },
+    "19": {
+      "titulo": "Te admiro porque…",
+      "mensaje": "[ESCRIBE AQUÍ] Algo que admiras de ella."
+    },
+    "20": {
+      "titulo": "Cita",
+      "mensaje": "[ESCRIBE AQUÍ] Prepárate, que esta noche salimos."
+    },
+    "21": {
+      "titulo": "Nuestra lista",
+      "mensaje": "[ESCRIBE AQUÍ] 5 cosas que quieres hacer con ella el año que viene."
+    },
+    "22": {
+      "titulo": "Casi está",
+      "mensaje": "[ESCRIBE AQUÍ] Un mensaje dulce, que ya queda muy poco."
+    },
+    "23": {
+      "titulo": "Mañana…",
+      "mensaje": "[ESCRIBE AQUÍ] Una pista de la gran sorpresa final."
+    },
+    "24": {
+      "titulo": "Feliz Nochebuena",
+      "mensaje": "[ESCRIBE AQUÍ] La carta más especial de todas."
+    }
+  }
+}

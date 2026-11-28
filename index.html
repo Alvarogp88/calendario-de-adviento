@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nuestro calendario de adviento</title>
+  <meta name="theme-color" content="#7a1f3d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="corazones" aria-hidden="true"></div>
+
+  <header class="cabecera">
+    <h1 id="titulo">Para ti, mi amor</h1>
+    <p id="subtitulo">Una sorpresa cada día hasta Navidad</p>
+    <p id="aviso" class="aviso"></p>
+  </header>
+
+  <main>
+    <div id="rejilla" class="rejilla" aria-label="Días del calendario"></div>
+  </main>
+
+  <footer class="pie">
+    <p id="firma">Con todo mi cariño ❤</p>
+  </footer>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-fondo" data-cerrar></div>
+    <article class="carta" role="dialog" aria-modal="true" aria-labelledby="carta-titulo">
+      <button class="cerrar" type="button" data-cerrar aria-label="Cerrar">×</button>
+      <p class="carta-dia" id="carta-dia"></p>
+      <h2 id="carta-titulo"></h2>
+      <img id="carta-imagen" alt="" hidden>
+      <p id="carta-mensaje" class="carta-mensaje"></p>
+      <a id="carta-enlace" class="boton" target="_blank" rel="noopener" hidden></a>
+    </article>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
