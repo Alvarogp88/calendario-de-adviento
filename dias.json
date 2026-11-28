@@ -1,107 +1,126 @@
 {
-  "_instrucciones": "Cambia los textos de cada día. 'imagen' (opcional) es una ruta como ./img/foto1.jpg. 'enlace' (opcional) es una URL, por ejemplo una canción de Spotify, y 'textoEnlace' el texto del botón.",
+  "_instrucciones": "Rellena los huecos {{ASÍ}} con vuestros detalles. Las fotos van en img/ con el nombre que indica 'imagen' (dia3.jpg, dia9.jpg, dia17.jpg). Audios y vídeos: súbelos a Google Drive, YouTube o similar y pon el enlace en 'enlace'.",
   "anio": 2026,
   "titulo": "Para ti, mi amor",
   "subtitulo": "Una sorpresa cada día hasta Navidad",
   "firma": "Con todo mi cariño ❤",
   "dias": {
     "1": {
-      "titulo": "Empieza la cuenta atrás",
-      "mensaje": "[ESCRIBE AQUÍ] Un mensaje bonito para empezar el mes juntos."
+      "titulo": "Bienvenida a tu calendario",
+      "mensaje": "Hola, {{APODO}}. Durante 24 días vas a abrir una casilla cada día y detrás habrá una sorpresa: cartas, canciones, fotos, audios, vídeos y algún regalo. Solo puedes abrir la del día, nada de hacer trampas. Para empezar con buen sabor de boca, busca tu {{SU_CHOCOLATE_FAVORITO}} en {{ESCONDITE_DIA_1}}."
     },
     "2": {
-      "titulo": "Un recuerdo",
-      "mensaje": "[ESCRIBE AQUÍ] Cuéntale un recuerdo vuestro que te haga sonreír."
+      "titulo": "Tu banda sonora de diciembre",
+      "mensaje": "Te he hecho una lista de canciones para que este mes suene a nosotros. Escúchala cuando quieras, y sobre todo cuando me eches de menos.",
+      "enlace": "{{ENLACE_PLAYLIST}}",
+      "textoEnlace": "Escuchar la playlist"
     },
     "3": {
-      "titulo": "Vale por…",
-      "mensaje": "[ESCRIBE AQUÍ] Vale por un desayuno en la cama."
+      "titulo": "Nuestra foto favorita",
+      "mensaje": "Esta es mi foto favorita de los dos. Dale la vuelta a la copia en papel que te he dejado en {{ESCONDITE_DIA_3}}: detrás te he escrito el recuerdo de ese día.",
+      "imagen": "./img/dia3.jpg"
     },
     "4": {
-      "titulo": "Nuestra canción",
-      "mensaje": "[ESCRIBE AQUÍ] Una canción que os recuerde a los dos.",
-      "enlace": "https://open.spotify.com/",
-      "textoEnlace": "Escuchar nuestra canción"
+      "titulo": "Esto solo lo entendemos tú y yo",
+      "mensaje": "«{{CHISTE_INTERNO_O_FRASE_DE_SU_SERIE}}». Si te has reído, misión cumplida."
     },
     "5": {
-      "titulo": "Lo que más me gusta de ti",
-      "mensaje": "[ESCRIBE AQUÍ] Una cosa que te encanta de ella."
+      "titulo": "Escucha mi voz",
+      "mensaje": "Te he grabado una nota de voz contándote por qué me gusta tanto pasar tiempo contigo. Ponte los cascos.",
+      "enlace": "{{ENLACE_AUDIO_DIA_5}}",
+      "textoEnlace": "Escuchar el audio"
     },
     "6": {
-      "titulo": "Plan sorpresa",
-      "mensaje": "[ESCRIBE AQUÍ] Una pista del plan de hoy."
+      "titulo": "Un detallito",
+      "mensaje": "Hoy toca regalo pequeño: {{REGALO_PEQUENO_DIA_6}}. Lo tienes en {{ESCONDITE_DIA_6}}. Que te dé calorcito este invierno."
     },
     "7": {
-      "titulo": "Una foto",
-      "mensaje": "[ESCRIBE AQUÍ] Pon una foto vuestra en la carpeta img/ y escribe su nombre en \"imagen\"."
+      "titulo": "Vale por…",
+      "mensaje": "Este vale te da derecho a {{DESAYUNO_EN_LA_CAMA_O_SU_CENA_FAVORITA}}, el día que tú elijas. Solo tienes que enseñarme esta pantalla."
     },
     "8": {
-      "titulo": "Vale por…",
-      "mensaje": "[ESCRIBE AQUÍ] Vale por una peli elegida por ti, con manta y palomitas."
+      "titulo": "Nuestras tomas falsas",
+      "mensaje": "He juntado nuestros momentos más tontos y graciosos. Prohibido no reírse.",
+      "enlace": "{{ENLACE_VIDEO_DIA_8}}",
+      "textoEnlace": "Ver el vídeo"
     },
     "9": {
-      "titulo": "Gracias",
-      "mensaje": "[ESCRIBE AQUÍ] Algo por lo que le das las gracias."
+      "titulo": "Fotomatón",
+      "mensaje": "Cuatro fotos, cuatro caras, una pareja un poco payasa. La tira en papel te espera en {{ESCONDITE_DIA_9}}.",
+      "imagen": "./img/dia9.jpg"
     },
     "10": {
-      "titulo": "Un poema",
-      "mensaje": "[ESCRIBE AQUÍ] Unos versos para ella."
+      "titulo": "Acertijo",
+      "mensaje": "Pasado mañana te espera un regalo. Aquí va tu pista: {{ACERTIJO_SOBRE_EL_REGALO_DEL_DIA_12}}. ¿Lo adivinas?"
     },
     "11": {
-      "titulo": "Busca en…",
-      "mensaje": "[ESCRIBE AQUÍ] Una pista para encontrar un regalito escondido en casa."
+      "titulo": "Esta canción eres tú",
+      "mensaje": "«{{CANCION_ESPECIAL}}». Cada vez que suena me acuerdo de {{QUE_TE_RECUERDA_LA_CANCION}}.",
+      "enlace": "{{ENLACE_CANCION_DIA_11}}",
+      "textoEnlace": "Escuchar la canción"
     },
     "12": {
-      "titulo": "Nuestro primer…",
-      "mensaje": "[ESCRIBE AQUÍ] Recuerda vuestra primera cita, viaje o beso."
+      "titulo": "¡Regalo!",
+      "mensaje": "¿Acertaste con el acertijo? Es {{REGALO_MEDIANO_DIA_12}}, eso que llevabas tiempo queriendo. Lo encontrarás en {{ESCONDITE_DIA_12}}."
     },
     "13": {
-      "titulo": "Vale por…",
-      "mensaje": "[ESCRIBE AQUÍ] Vale por un masaje de 20 minutos."
+      "titulo": "Ábrelo cuando tengas un mal día",
+      "mensaje": "Guarda este audio para un día gris. Y si hoy ya es uno de esos, dale al play ahora: estoy contigo.",
+      "enlace": "{{ENLACE_AUDIO_DIA_13}}",
+      "textoEnlace": "Escuchar cuando lo necesites"
     },
     "14": {
-      "titulo": "Un sueño juntos",
-      "mensaje": "[ESCRIBE AQUÍ] Un viaje o plan que os gustaría hacer."
+      "titulo": "5 cosas que quiero hacer contigo el año que viene",
+      "mensaje": "1. {{PLAN_1}}\n2. {{PLAN_2}}\n3. {{PLAN_3}}\n4. {{PLAN_4}}\n5. {{PLAN_5}}\nY todo lo que se nos ocurra por el camino."
     },
     "15": {
-      "titulo": "Mitad del camino",
-      "mensaje": "[ESCRIBE AQUÍ] Ya vamos por la mitad, un mensaje para animarla."
+      "titulo": "Para picar",
+      "mensaje": "Hoy toca algo rico: {{SU_SNACK_FAVORITO}}. Está en {{ESCONDITE_DIA_15}}. No te lo comas todo de golpe (o sí)."
     },
     "16": {
-      "titulo": "Receta",
-      "mensaje": "[ESCRIBE AQUÍ] Hoy cocinamos juntos esta receta."
+      "titulo": "Un saludo muy especial",
+      "mensaje": "Hay gente que te quiere mucho y que tenía algo que decirte. Dale al play.",
+      "enlace": "{{ENLACE_VIDEO_SALUDOS_DIA_16}}",
+      "textoEnlace": "Ver el vídeo"
     },
     "17": {
-      "titulo": "Una foto",
-      "mensaje": "[ESCRIBE AQUÍ] Otra foto especial."
+      "titulo": "Antes y ahora",
+      "mensaje": "Hemos recreado aquella foto de {{FOTO_ORIGINAL_QUE_RECREASTEIS}}. Hay cosas que cambian y otras que no: te sigo mirando igual.",
+      "imagen": "./img/dia17.jpg"
     },
     "18": {
       "titulo": "Vale por…",
-      "mensaje": "[ESCRIBE AQUÍ] Vale por un día sin fregar platos."
+      "mensaje": "Este vale te da derecho a {{MASAJE_O_TARDE_DE_PELIS_SIN_INTERRUPCIONES}}. Sin móviles, sin prisas y sin caducidad."
     },
     "19": {
-      "titulo": "Te admiro porque…",
-      "mensaje": "[ESCRIBE AQUÍ] Algo que admiras de ella."
+      "titulo": "Para que no se te olvide",
+      "mensaje": "{{CUMPLIDO_O_FRASE_MOTIVADORA}}"
     },
     "20": {
-      "titulo": "Cita",
-      "mensaje": "[ESCRIBE AQUÍ] Prepárate, que esta noche salimos."
+      "titulo": "Otro detallito",
+      "mensaje": "Hoy tienes {{REGALO_PEQUENO_DIA_20}}, hecho solo para ti. Búscalo en {{ESCONDITE_DIA_20}}."
     },
     "21": {
-      "titulo": "Nuestra lista",
-      "mensaje": "[ESCRIBE AQUÍ] 5 cosas que quieres hacer con ella el año que viene."
+      "titulo": "Concierto privado",
+      "mensaje": "Prometo que lo he intentado: aquí me tienes {{CANTANDO_O_LEYENDO_QUE}}. Se aceptan aplausos y risas.",
+      "enlace": "{{ENLACE_AUDIO_DIA_21}}",
+      "textoEnlace": "Escuchar"
     },
     "22": {
-      "titulo": "Casi está",
-      "mensaje": "[ESCRIBE AQUÍ] Un mensaje dulce, que ya queda muy poco."
+      "titulo": "Una letra para ti",
+      "mensaje": "Te he impreso la letra de «{{CANCION_DE_LA_LETRA}}». Está en {{ESCONDITE_DIA_22}}. Léela mientras suena.",
+      "enlace": "{{ENLACE_CANCION_DIA_22}}",
+      "textoEnlace": "Poner la canción"
     },
     "23": {
       "titulo": "Mañana…",
-      "mensaje": "[ESCRIBE AQUÍ] Una pista de la gran sorpresa final."
+      "mensaje": "Aquí tienes un pequeño tráiler de lo que pasará mañana. Mira bien los detalles.",
+      "enlace": "{{ENLACE_VIDEO_TRAILER_DIA_23}}",
+      "textoEnlace": "Ver el tráiler"
     },
     "24": {
-      "titulo": "Feliz Nochebuena",
-      "mensaje": "[ESCRIBE AQUÍ] La carta más especial de todas."
+      "titulo": "Feliz Nochebuena, {{APODO}}",
+      "mensaje": "{{CARTA_LARGA_FINAL}}\n\nY ahora sí: tu regalo de hoy es {{REGALO_PRINCIPAL_O_PLAN}}. Te quiero."
     }
   }
 }
