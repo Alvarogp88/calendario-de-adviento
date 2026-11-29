@@ -30,7 +30,7 @@
       "titulo": "Escucha mi voz",
       "mensaje": "Te he grabado una nota de voz contándote por qué me gusta tanto pasar tiempo contigo. Ponte los cascos.",
       "tipo": "audio",
-      "enlace": "{{ENLACE_AUDIO_DIA_5}}",
+      "enlace": "./media/dia5.mp3",
       "textoEnlace": "Escuchar el audio"
     },
     "6": {
@@ -71,7 +71,7 @@
       "titulo": "Ábrelo cuando tengas un mal día",
       "mensaje": "Guarda este audio para un día gris. Y si hoy ya es uno de esos, dale al play ahora: estoy contigo.",
       "tipo": "audio",
-      "enlace": "{{ENLACE_AUDIO_DIA_13}}",
+      "enlace": "./media/dia13.mp3",
       "textoEnlace": "Escuchar cuando lo necesites"
     },
     "14": {
