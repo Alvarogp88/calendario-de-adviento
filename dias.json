@@ -7,8 +7,8 @@
   "dias": {
     "1": {
       "titulo": "Bienvenida a tu calendario mi amor",
-      "mensaje": "Hola mi vida. Durante este diciembre vas a abrir una casilla cada día y detrás habrá una sorpresa: cartas, canciones, fotos, audios, vídeos y algún regalo. Solo puedes abrir la del día, nada de hacer trampas. Espero que disfrutes tanto como yo creando este calendario. Para empezar con buen sabor de boca, busca tu vale para un postre, chocolate, paptatas o lo que quieras en {{ESCONDITE_DIA_1}}.",
-      "imagen": "./img/dia3.jpg"
+      "mensaje": "Hola mi vida. Durante este diciembre vas a abrir una casilla cada día y detrás habrá una sorpresa: cartas, canciones, fotos, audios, vídeos y algún regalo. Solo puedes abrir la del día, nada de hacer trampas. Espero que disfrutes tanto como yo creando este calendario. Para empezar con buen sabor de boca, busca tu vale para un postre, chocolate, paptatas o lo que quieras.",
+      "imagen": "./img/dia1.jpg"
     },
     "2": {
       "titulo": "Tu banda sonora de diciembre",
@@ -19,7 +19,7 @@
     "3": {
       "titulo": "Nuestra foto favorita",
       "mensaje": "Esta es mi foto favorita de los dos. Que decir de este día, fui sin conocer a nadie mas que tú y me lo pasé increible, sabía que solo estar contigo era sificiente. Encima verte tan espectacular y hermosa. Se puede ver en mis ojos lo que te amo.",
-      "imagen": "./img/dia3.jpg"
+      "imagen": "./img/dia3.jpeg"
     },
     "4": {
       "titulo": "Un detallito",
@@ -105,21 +105,7 @@
     },
     "21": {
       "titulo": "Poema escrito a mano",
-      "mensaje": "*Prometo que lo he intentado: tienes el poema que ha salido de pensar en ti. Se aceptan aplausos y lágrimas. 
-      Tienes una sonrisa que ilumina el día,
-      con la fuerza y la luz del propio sol,
-      la calma y sutileza de la luna,
-      que entre todas las estrellas brilla más.
-
-      Tu corazón es inmenso, casi infinito,
-      aunque frágil por sentir con tanto amor;
-      te preocupas por el mundo y su destino,
-      y esa entrega te hace única, mi bichillo.
-
-      Eres lo más hermoso e increíble
-      que mis ojos han podido conocer jamás,
-      un regalo que la vida me ha ofrecido,
-      y te quiero con el alma, cada día más.*"
+      "mensaje": "Prometo que lo he intentado: tienes el poema que ha salido de pensar en ti. Se aceptan aplausos y lágrimas.\n\nTienes una sonrisa que ilumina el día,\ncon la fuerza y la luz del propio sol,\nla calma y sutileza de la luna,\nque entre todas las estrellas brilla más.\n\nTu corazón es inmenso, casi infinito,\naunque frágil por sentir con tanto amor;\nte preocupas por el mundo y su destino,\ny esa entrega te hace única, mi bichillo.\n\nEres lo más hermoso e increíble\nque mis ojos han podido conocer jamás,\nun regalo que la vida me ha ofrecido,\ny te quiero con el alma, cada día más."
     },
     "22": {
       "titulo": "Un vale especial",
