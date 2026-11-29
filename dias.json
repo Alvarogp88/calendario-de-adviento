@@ -7,7 +7,7 @@
   "dias": {
     "1": {
       "titulo": "Bienvenida a tu calendario mi amor",
-      "mensaje": "Hola mi vida. Durante este diciembre vas a abrir una casilla cada día y detrás habrá una sorpresa: cartas, canciones, fotos, audios, vídeos y algún regalo. Solo puedes abrir la del día, nada de hacer trampas. Espero que disfrutes tanto como yo creando este calendario. Para empezar con buen sabor de boca, busca tu vale para un postre, chocolate, paptatas o lo que quieras en {{ESCONDITE_DIA_1}}.",
+      "mensaje": "Hola mi vida. Durante este diciembre vas a abrir una casilla cada día y detrás habrá una sorpresa: cartas, canciones, fotos, audios, vídeos y algún regalo. Solo puedes abrir la del día, nada de hacer trampas. Espero que disfrutes tanto como yo creando este calendario. Para empezar con buen sabor de boca, busca tu vale para un postre, chocolate, paptatas o lo que quieras.",
       "imagen": "./img/dia3.jpg"
     },
     "2": {
@@ -18,12 +18,12 @@
     },
     "3": {
       "titulo": "Nuestra foto favorita",
-      "mensaje": "Esta es mi foto favorita de los dos. Dale la vuelta a la copia en papel que te he dejado en {{ESCONDITE_DIA_3}}: detrás te he escrito el recuerdo de ese día.",
+      "mensaje": "Esta es mi foto favorita de los dos. Que decir de este día, me apunte porque queria vivir algo tan increíble como es una boda a tu lado. Sin conocer a nadie y solo de tu mano puedo decir que no solo ha sido uno de los mejores días, sino que encima conocimos a gente nueva. Estabas tan guapa y deslumbrante. Creo que se puede ver en mi cara lo que eres para mí. Mi foto favorita de ambos por las sonrisas los ojos, lo que significa. Te amo mi niña ",
       "imagen": "./img/dia3.jpg"
     },
     "4": {
       "titulo": "Un detallito",
-      "mensaje": "Hoy estas de camino a Málaga y que mejor manera de llegar que con un detallit0. Lo tienes en {{ESCONDITE_DIA_6}} solo tienes que presentarme el vale. Que te dé calorcito este invierno.",
+      "mensaje": "Hoy estas de camino a Málaga y que mejor manera de llegar que con un detallito. Solo tienes que presentarme el vale cuando llegues. Que te dé calorcito este invierno.",
       "imagen": "./img/dia4.jpg"
     },
     "5": {
@@ -34,16 +34,16 @@
     },
     "6": {
       "titulo": "Acertijo",
-      "mensaje": "Pasado mañana te espera un detalle. Aquí va tu pista: {{Tengo hojas, pero no soy un arbol. Guardo secretos y no tengo boca. Y aunque paso los días contigo, solo hablo cuando tú hablas}}. ¿Lo adivinas?"
+      "mensaje": "Pasado mañana te espera un detalle. Aquí va tu pista: Tengo hojas, pero no soy un arbol. Guardo secretos y no tengo boca. Y aunque paso los días contigo, solo hablo cuando tú hablas. ¿Lo adivinas?"
     },
     "7": {
       "titulo": "Vale por…",
-      "mensaje": "Este vale te da derecho a {{UN_MASAJE_CON_FINAL_FELIZ🤭}}, el día que tú elijas. Solo tienes que enseñarme este vale.",
+      "mensaje": "Este vale te da derecho a UN_MASAJE_CON_FINAL_FELIZ🤭, el día que tú elijas. Solo tienes que enseñarme este vale.",
       "imagen": "./img/dia9.jpg"
     },
     "8": {
       "titulo": "Otro detallito",
-      "mensaje": "Hoy tienes otro detallito que he pensado te va a hacer mucha ilusión. Búscalo en {{ESCONDITE_DIA_20}}."
+      "mensaje": "Hoy tienes otro detallito que he pensado te va a hacer mucha ilusión."
     },
     "9": {
       "titulo": "Fotomatón",
@@ -52,17 +52,19 @@
     },
     "10": {
       "titulo": "Esto solo lo entendemos tú y yo",
-      "mensaje": "«Dices que me parezco mucho a Chandler». Si te has reído, misión cumplida."
+      "mensaje": "«Dices que me parezco mucho a Chandler». Si te has reído, misión cumplida.",
+      "enlace": "{{ENLACE_Video_DIA_13}}",
+      "textoEnlace": "Escuchar cuando lo necesites"
     },
     "11": {
-      "titulo": "Esta canción eres tú",
-      "mensaje": "«{{CANCION_ESPECIAL}}». Cada vez que suena me acuerdo de {{QUE_TE_RECUERDA_LA_CANCION}}.",
+      "titulo": "Esta canción es para tí",
+      "mensaje": "Esta canción te la dedico, creo expresa muy bien lo que siento por tí, me gusta todo de mi niña.",
       "enlace": "{{ENLACE_CANCION_DIA_11}}",
       "textoEnlace": "Escuchar la canción"
     },
     "12": {
-      "titulo": "¡Regalo!",
-      "mensaje": "¿Acertaste con el acertijo? Es {{REGALO_MEDIANO_DIA_12}}, eso que llevabas tiempo queriendo. Lo encontrarás en {{ESCONDITE_DIA_12}}."
+      "titulo": "Hoy te dedico una frase",
+      "mensaje": "Me has enseñado lo que es amar a alguien de verdad. Cuando te miro, desarreglada, enfadada, triste, se que eres tú. Y de eso se trata, he entendido que quiero compartir mi vida contigo, quiero ser feliz a tu lado pero sobre todo estar ahi cuando todo vaya mal, quiero que me acompañes en mis defectos y virtudes, cuando no soy suficiente y cuando si. Me he dado cuenta que te amo y para mi eso significa elegirte todos los días, en los buenos y sobre todo en los malos "
     },
     "13": {
       "titulo": "Ábrelo cuando tengas un mal día",
@@ -76,11 +78,11 @@
     },
     "15": {
       "titulo": "Para picar",
-      "mensaje": "Hoy toca algo rico: {{Patatas Ruffles}}. Está en {{ESCONDITE_DIA_15}}. No te lo comas todo de golpe (o sí)."
+      "mensaje": "Hoy toca algo rico: Patatas Ruffles. No te lo comas todo de golpe (o sí)."
     },
     "16": {
       "titulo": "Un reto divertido",
-      "mensaje": "Hoy he pensado en proponerte un reto, ya que te gusta mucho hacer fotos y a mi que me las mandes quiero que todo lo que veas durante este dia que sea azul, el cielo, lo que te pones, etc, le hagas una foto y luego haces un colage",
+      "mensaje": "Hoy he pensado en proponerte un reto, ya que te gusta mucho hacer fotos y a mi que me las mandes quiero que todo lo que veas durante este dia que sea azul, el cielo, lo que te pones, etc, le hagas una foto y luego haces un colage"
     },
     "17": {
       "titulo": "Foto😉",
@@ -93,7 +95,7 @@
     },
     "19": {
       "titulo": "Para que no se te olvide",
-      "mensaje": "{{CUMPLIDO_O_FRASE_MOTIVADORA}}"
+      "mensaje": "Eres la niña más trabajadora y capaz que he conocido. Sobre todo un ejemplo a seguir, por tu manera de ser, tus valores, tu manera de ver la vida. Admiración y orgullo es lo que siento por tí"
     },
      "20": {
       "titulo": "Nuestros momentos",
@@ -104,12 +106,12 @@
     "21": {
       "titulo": "Poema escrito a mano",
       "mensaje": "Prometo que lo he intentado: tienes el poema que ha salido de pensar en ti. Se aceptan aplausos y lágrimas.",
+      "mensaje2": "" 
     },
     "22": {
-      "titulo": "Una letra para ti",
-      "mensaje": "Te he impreso la letra de «{{CANCION_DE_LA_LETRA}}». Está en {{ESCONDITE_DIA_22}}. Léela mientras suena.",
-      "enlace": "{{ENLACE_CANCION_DIA_22}}",
-      "textoEnlace": "Poner la canción"
+      "titulo": "Un vale especial",
+      "mensaje": "Por supuesto no podía faltar un vale para lo que sea que quieras pedir, ya como lo usas queda en tus manos😘.",
+      "imagen":"./img/dia22.jpg"
     },
     "23": {
       "titulo": "Mañana…",
