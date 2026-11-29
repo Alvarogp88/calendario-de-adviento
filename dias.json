@@ -7,8 +7,8 @@
   "dias": {
     "1": {
       "titulo": "Bienvenida a tu calendario mi amor",
-      "mensaje": "Hola mi vida. Durante este diciembre vas a abrir una casilla cada día y detrás habrá una sorpresa: cartas, canciones, fotos, audios, vídeos y algún regalo. Solo puedes abrir la del día, nada de hacer trampas. Espero que disfrutes tanto como yo creando este calendario. Para empezar con buen sabor de boca, busca tu vale para un postre, chocolate, paptatas o lo que quieras en {{ESCONDITE_DIA_1}}.",
-      "imagen": "./img/dia3.jpg"
+      "mensaje": "Hola mi vida. Durante este diciembre vas a abrir una casilla cada día y detrás habrá una sorpresa: cartas, canciones, fotos, audios, vídeos y algún regalo. Solo puedes abrir la del día, nada de hacer trampas. Espero que disfrutes tanto como yo creando este calendario. Para empezar con buen sabor de boca, busca tu vale para un postre, chocolate, paptatas o lo que quieras.",
+      "imagen": "./img/dia1.jpg"
     },
     "2": {
       "titulo": "Tu banda sonora de diciembre",
@@ -18,8 +18,8 @@
     },
     "3": {
       "titulo": "Nuestra foto favorita",
-      "mensaje": "Esta es mi foto favorita de los dos. Dale la vuelta a la copia en papel que te he dejado en {{ESCONDITE_DIA_3}}: detrás te he escrito el recuerdo de ese día.",
-      "imagen": "./img/dia3.jpg"
+      "mensaje": "Esta es mi foto favorita de los dos. Que decir de este día, me apunte porque queria vivir algo tan increíble como es una boda a tu lado. Sin conocer a nadie y solo de tu mano puedo decir que no solo ha sido uno de los mejores días, sino que encima conocimos a gente nueva. Estabas tan guapa y deslumbrante. Creo que se puede ver en mi cara lo que eres para mí. Mi foto favorita de ambos por las sonrisas los ojos, lo que significa. Te amo mi niña ",
+      "imagen": "./img/dia3.jpeg"
     },
     "4": {
       "titulo": "Un detallito",
