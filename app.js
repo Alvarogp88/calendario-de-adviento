@@ -76,17 +76,95 @@
     else { img.hidden = true; img.removeAttribute("src"); }
 
     var enlace = document.getElementById("carta-enlace");
-    if (info.enlace) {
-      enlace.href = info.enlace;
-      enlace.textContent = info.textoEnlace || "Abrir sorpresa";
-      enlace.hidden = false;
-    } else { enlace.hidden = true; }
+    var caja = document.getElementById("carta-medio");
+    caja.innerHTML = "";
+    caja.hidden = true;
+    enlace.hidden = true;
+    enlace.classList.remove("secundario");
+
+    // Si el enlace todavía es un hueco {{ASÍ}}, no se muestra nada.
+    var url = (info.audio || info.video || info.enlace || "").trim();
+    if (url && url.indexOf("{{") === -1) {
+      var medio = crearMedio(url, info);
+      if (medio) {
+        caja.appendChild(medio.elemento);
+        caja.hidden = false;
+        // Debajo de los reproductores de Drive/YouTube/Spotify, un enlace por si no carga.
+        if (medio.externo) {
+          enlace.href = url;
+          enlace.textContent = "¿No se ve? Ábrelo aquí";
+          enlace.classList.add("secundario");
+          enlace.hidden = false;
+        }
+      } else {
+        enlace.href = url;
+        enlace.textContent = info.textoEnlace || "Abrir sorpresa";
+        enlace.hidden = false;
+      }
+    }
 
     modal.hidden = false;
     modal.querySelector(".cerrar").focus();
   }
 
-  function cerrarCarta() { modal.hidden = true; }
+  // ---------- Audio y vídeo ----------
+  // Devuelve { elemento, externo } o null si el enlace no se puede reproducir dentro.
+  function crearMedio(url, info) {
+    var limpia = url.split("#")[0].split("?")[0].toLowerCase();
+    var tipo = info.tipo || (info.audio ? "audio" : info.video ? "video" : null);
+    if (!tipo && /\.(mp3|m4a|aac|ogg|oga|opus|wav)$/.test(limpia)) tipo = "audio";
+    if (!tipo && /\.(mp4|m4v|webm|mov)$/.test(limpia)) tipo = "video";
+
+    var m;
+    // YouTube: watch?v=, youtu.be/, shorts/, embed/
+    if ((m = url.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/)|youtu\.be\/)([\w-]{11})/))) {
+      return { externo: true, elemento: marco("https://www.youtube-nocookie.com/embed/" + m[1] + "?rel=0&playsinline=1", "panoramico") };
+    }
+    // Google Drive: /file/d/ID/... o ?id=ID
+    if (/drive\.google\.com/.test(url) && (m = url.match(/\/file\/d\/([\w-]+)/) || url.match(/[?&]id=([\w-]+)/))) {
+      var marcoDrive = marco("https://drive.google.com/file/d/" + m[1] + "/preview", tipo === "audio" ? "" : "panoramico");
+      if (tipo === "audio") marcoDrive.style.height = "120px";
+      return { externo: true, elemento: marcoDrive };
+    }
+    // Spotify: canción, playlist, álbum, episodio
+    if ((m = url.match(/open\.spotify\.com\/(?:intl-[a-z-]+\/)?(track|playlist|album|episode|show)\/([A-Za-z0-9]+)/))) {
+      var marcoSpotify = marco("https://open.spotify.com/embed/" + m[1] + "/" + m[2], "spotify");
+      marcoSpotify.style.height = (m[1] === "track" || m[1] === "episode") ? "152px" : "352px";
+      return { externo: true, elemento: marcoSpotify };
+    }
+    // Archivos subidos al repositorio (por ejemplo ./media/dia5.mp3)
+    if (tipo) {
+      var el = document.createElement(tipo);
+      el.controls = true;
+      el.preload = "metadata";
+      el.src = url;
+      if (tipo === "video") {
+        el.setAttribute("playsinline", "");
+        if (info.portada) el.poster = info.portada;
+      }
+      return { externo: false, elemento: el };
+    }
+    return null;
+  }
+
+  function marco(src, clase) {
+    var f = document.createElement("iframe");
+    f.src = src;
+    if (clase) f.className = clase;
+    f.setAttribute("allow", "autoplay; encrypted-media; fullscreen; picture-in-picture; clipboard-write");
+    f.setAttribute("allowfullscreen", "");
+    f.setAttribute("loading", "lazy");
+    f.title = "Reproductor";
+    return f;
+  }
+
+  // Al cerrar se vacía el reproductor para que deje de sonar.
+  function cerrarCarta() {
+    modal.hidden = true;
+    var caja = document.getElementById("carta-medio");
+    caja.innerHTML = "";
+    caja.hidden = true;
+  }
 
   modal.addEventListener("click", function (e) {
     if (e.target.hasAttribute("data-cerrar")) cerrarCarta();
