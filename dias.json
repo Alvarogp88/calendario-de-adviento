@@ -18,7 +18,7 @@
     },
     "3": {
       "titulo": "Nuestra foto favorita",
-      "mensaje": "Esta es mi foto favorita de los dos. Dale la vuelta a la copia en papel que te he dejado en {{ESCONDITE_DIA_3}}: detrás te he escrito el recuerdo de ese día.",
+      "mensaje": "Esta es mi foto favorita de los dos. Que decir de este día, fui sin conocer a nadie mas que tú y me lo pasé increible, sabía que solo estar contigo era sificiente. Encima verte tan espectacular y hermosa. Se puede ver en mis ojos lo que te amo.",
       "imagen": "./img/dia3.jpg"
     },
     "4": {
@@ -59,12 +59,12 @@
     "11": {
       "titulo": "Esta canción es para tí",
       "mensaje": "Esta canción te la dedico, creo expresa muy bien lo que siento por tí, me gusta todo de mi niña.",
-      "enlace": "{{ENLACE_CANCION_DIA_11}}",
+      "enlace": "https://open.spotify.com/intl-es/track/3U4isOIWM3VvDubwSI3y7a?si=fe750ad7d1324a6d",
       "textoEnlace": "Escuchar la canción"
     },
     "12": {
       "titulo": "Hoy te dedico una frase",
-      "mensaje": "Me has enseñado lo que es amar a alguien de verdad. Cuando te miro, desarreglada, enfadada, triste, se que eres tú. Y de eso se trata, he entendido que quiero compartir mi vida contigo, quiero ser feliz a tu lado pero sobre todo estar ahi cuando todo vaya mal, quiero que me acompañes en mis defectos y virtudes, cuando no soy suficiente y cuando si. Me he dado cuenta que te amo y para mi eso significa elegirte todos los días, en los buenos y sobre todo en los malos "
+      "mensaje": "Me has enseñado lo que es amar a alguien de verdad. Cuando te miro desarreglada, enfadada, triste, se que eres tú. Y de eso se trata, he entendido que quiero compartir mi vida contigo, quiero ser feliz a tu lado pero sobre todo estar ahi cuando todo vaya mal, quiero que me acompañes en mis defectos y virtudes, cuando no soy suficiente y cuando si. Me he dado cuenta que te amo y para mi eso significa elegirte todos los días, en los buenos y sobre todo en los malos "
     },
     "13": {
       "titulo": "Ábrelo cuando tengas un mal día",
@@ -78,7 +78,7 @@
     },
     "15": {
       "titulo": "Para picar",
-      "mensaje": "Hoy toca algo rico: Patatas Ruffles. No te lo comas todo de golpe (o sí)."
+      "mensaje": "Hoy toca algo rico: Con toda mi aprobación comprate lo que sea que te apetezca o cógelo de la despensa. No te lo comas todo de golpe (o sí)."
     },
     "16": {
       "titulo": "Un reto divertido",
@@ -91,7 +91,7 @@
     },
     "18": {
       "titulo": "Vale por…",
-      "mensaje": "Este vale te da derecho a {{CENA_ROMANTICA}}. Sin móviles, sin prisas y sin caducidad."
+      "mensaje": "Este vale te da derecho a CENA_ROMANTICA. Sin móviles, sin prisas y sin caducidad."
     },
     "19": {
       "titulo": "Para que no se te olvide",
@@ -105,7 +105,21 @@
     },
     "21": {
       "titulo": "Poema escrito a mano",
-      "mensaje": "Prometo que lo he intentado: tienes el poema que ha salido de pensar en ti. Se aceptan aplausos y lágrimas."
+      "mensaje": "*Prometo que lo he intentado: tienes el poema que ha salido de pensar en ti. Se aceptan aplausos y lágrimas. 
+      Tienes una sonrisa que ilumina el día,
+      con la fuerza y la luz del propio sol,
+      la calma y sutileza de la luna,
+      que entre todas las estrellas brilla más.
+
+      Tu corazón es inmenso, casi infinito,
+      aunque frágil por sentir con tanto amor;
+      te preocupas por el mundo y su destino,
+      y esa entrega te hace única, mi bichillo.
+
+      Eres lo más hermoso e increíble
+      que mis ojos han podido conocer jamás,
+      un regalo que la vida me ha ofrecido,
+      y te quiero con el alma, cada día más.*"
     },
     "22": {
       "titulo": "Un vale especial",
