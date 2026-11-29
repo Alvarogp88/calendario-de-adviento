@@ -1,5 +1,5 @@
 {
-  "_instrucciones": "Rellena los huecos {{ASÍ}} con vuestros detalles. Las fotos van en img/ con el nombre que indica 'imagen' (dia3.jpg, dia9.jpg, dia17.jpg). Audios y vídeos: súbelos a Google Drive, YouTube o similar y pon el enlace en 'enlace'.",
+  "_instrucciones": "Rellena los huecos {{ASÍ}} con vuestros detalles. Las fotos van en img/ con el nombre que indica 'imagen' (dia3.jpg, dia9.jpg, dia17.jpg). Audios y vídeos se reproducen dentro de la carta: sube el archivo a la carpeta media/ y pon en 'enlace' por ejemplo ./media/dia5.mp3 o ./media/dia20.mp4, o pega un enlace de YouTube, Google Drive (compartido con 'cualquiera con el enlace') o Spotify. Mientras el enlace siga siendo un hueco {{ASÍ}} no se muestra nada.",
   "anio": 2026,
   "titulo": "Para ti, mi Bichillo❤️‍🩹",
   "subtitulo": "Una sorpresa cada día hasta Navidad",
@@ -29,6 +29,7 @@
     "5": {
       "titulo": "Escucha mi voz",
       "mensaje": "Te he grabado una nota de voz contándote por qué me gusta tanto pasar tiempo contigo. Ponte los cascos.",
+      "tipo": "audio",
       "enlace": "{{ENLACE_AUDIO_DIA_5}}",
       "textoEnlace": "Escuchar el audio"
     },
@@ -69,6 +70,7 @@
     "13": {
       "titulo": "Ábrelo cuando tengas un mal día",
       "mensaje": "Guarda este audio para un día gris. Y si hoy ya es uno de esos, dale al play ahora: estoy contigo.",
+      "tipo": "audio",
       "enlace": "{{ENLACE_AUDIO_DIA_13}}",
       "textoEnlace": "Escuchar cuando lo necesites"
     },
@@ -97,10 +99,11 @@
       "titulo": "Para que no se te olvide",
       "mensaje": "Eres la niña más trabajadora y capaz que he conocido. Sobre todo un ejemplo a seguir, por tu manera de ser, tus valores, tu manera de ver la vida. Admiración y orgullo es lo que siento por tí"
     },
-     "20": {
+    "20": {
       "titulo": "Nuestros momentos",
       "mensaje": "He juntado nuestros momentos durante estos meses. Prohibido ponerse a llorar😊.",
-      "enlace": "{{ENLACE_VIDEO_DIA_8}}",
+      "tipo": "video",
+      "enlace": "{{ENLACE_VIDEO_DIA_20}}",
       "textoEnlace": "Ver el vídeo"
     },
     "21": {
@@ -115,6 +118,7 @@
     "23": {
       "titulo": "Mañana…",
       "mensaje": "Aquí tienes un pequeño tráiler de lo que pasará mañana. Mira bien los detalles.",
+      "tipo": "video",
       "enlace": "{{ENLACE_VIDEO_TRAILER_DIA_23}}",
       "textoEnlace": "Ver el tráiler"
     },

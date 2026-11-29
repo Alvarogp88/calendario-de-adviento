@@ -124,6 +124,16 @@ main { position: relative; z-index: 1; }
 .cerrar { position: absolute; top: 8px; right: 12px; border: 0; background: none; font-size: 2rem; line-height: 1; color: #a8566f; cursor: pointer; }
 .boton { display: inline-block; padding: 10px 20px; border-radius: 999px; background: var(--fondo-2); color: var(--crema); text-decoration: none; font-weight: 700; }
 .boton[hidden] { display: none; }
+.boton.secundario { background: none; color: var(--fondo-2); padding: 6px 12px; font-size: .9rem; text-decoration: underline; }
+
+/* Audio y vídeo dentro de la carta */
+.carta-medio { margin: 0 0 16px; }
+.carta-medio[hidden] { display: none; }
+.carta-medio audio { width: 100%; }
+.carta-medio video { width: 100%; max-height: 70vh; border-radius: 12px; background: #000; display: block; }
+.carta-medio iframe { width: 100%; border: 0; border-radius: 12px; display: block; background: #000; }
+.carta-medio iframe.panoramico { aspect-ratio: 16 / 9; height: auto; }
+.carta-medio iframe.spotify { background: none; }
 
 .toast {
   position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom));
