@@ -72,6 +72,7 @@
     document.getElementById("carta-mensaje").textContent = info.mensaje || "";
 
     var img = document.getElementById("carta-imagen");
+    img.onerror = function () { img.hidden = true; };
     if (info.imagen) { img.src = info.imagen; img.alt = info.titulo || ""; img.hidden = false; }
     else { img.hidden = true; img.removeAttribute("src"); }
 

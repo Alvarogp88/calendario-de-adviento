@@ -30,7 +30,7 @@
       "titulo": "Escucha mi voz",
       "mensaje": "Te he grabado una nota de voz contándote por qué me gusta tanto pasar tiempo contigo. Ponte los cascos.",
       "tipo": "audio",
-      "enlace": "./media/dia5.mp3",
+      "enlace": "./media/dia5.mp4",
       "textoEnlace": "Escuchar el audio"
     },
     "6": {
@@ -40,7 +40,7 @@
     "7": {
       "titulo": "Vale por…",
       "mensaje": "Este vale te da derecho a UN_MASAJE_CON_FINAL_FELIZ🤭, el día que tú elijas. Solo tienes que enseñarme este vale.",
-      "imagen": "./img/dia9.jpg"
+      "imagen": "./img/dia7.jpg"
     },
     "8": {
       "titulo": "Otro detallito",
@@ -71,7 +71,7 @@
       "titulo": "Ábrelo cuando tengas un mal día",
       "mensaje": "Guarda este audio para un día gris. Y si hoy ya es uno de esos, dale al play ahora: estoy contigo.",
       "tipo": "audio",
-      "enlace": "./media/dia13.mp3",
+      "enlace": "./media/dia13.mp4",
       "textoEnlace": "Escuchar cuando lo necesites"
     },
     "14": {
@@ -93,7 +93,8 @@
     },
     "18": {
       "titulo": "Vale por…",
-      "mensaje": "Este vale te da derecho a CENA_ROMANTICA. Sin móviles, sin prisas y sin caducidad."
+      "mensaje": "Este vale te da derecho a CENA_ROMANTICA. Sin móviles, sin prisas y sin caducidad.",
+      "imagen": "./img/dia18.jpg"
     },
     "19": {
       "titulo": "Para que no se te olvide",
