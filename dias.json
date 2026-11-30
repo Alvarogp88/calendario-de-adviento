@@ -104,8 +104,9 @@
       "titulo": "Nuestros momentos",
       "mensaje": "He juntado nuestros momentos durante estos meses. Prohibido ponerse a llorar😊.",
       "tipo": "video",
-      "enlace": "{{ENLACE_VIDEO_DIA_20}}",
-      "textoEnlace": "Ver el vídeo"
+      "enlace": "./media/dia20.mp4",
+      "textoEnlace": "Ver el vídeo",
+      "portada": "./img/dia20-portada.jpg"
     },
     "21": {
       "titulo": "Poema escrito a mano",
@@ -114,7 +115,7 @@
     "22": {
       "titulo": "Un vale especial",
       "mensaje": "Por supuesto no podía faltar un vale para lo que sea que quieras pedir, ya como lo usas queda en tus manos😘.",
-      "imagen":"./img/dia22.jpg"
+      "imagen": "./img/dia22.jpg"
     },
     "23": {
       "titulo": "Mañana…",
