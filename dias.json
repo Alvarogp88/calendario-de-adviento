@@ -6,24 +6,24 @@
   "firma": "Con todo mi cariño. Te amo❤️💚",
   "dias": {
     "1": {
-      "titulo": "Bienvenida a tu calendario mi amor",
-      "mensaje": "Hola mi vida. Durante este diciembre vas a abrir una casilla cada día y detrás habrá una sorpresa: cartas, canciones, fotos, audios, vídeos y algún regalo. Solo puedes abrir la del día, nada de hacer trampas. Espero que disfrutes tanto como yo creando este calendario. Para empezar con buen sabor de boca, busca tu vale para un postre, chocolate, paptatas o lo que quieras.",
+      "titulo": "Bienvenida a tu calendario, mi amor",
+      "mensaje": "Hola, mi vida. Durante este diciembre vas a abrir una casilla cada día y detrás habrá una sorpresa: cartas, canciones, fotos, audios, vídeos y algún regalo. Solo puedes abrir la del día, nada de hacer trampas. Espero que disfrutes tanto como yo creando este calendario. Para empezar con buen sabor de boca, busca tu vale para un postre, chocolate, patatas o lo que quieras.",
       "imagen": "./img/dia1.jpg"
     },
     "2": {
       "titulo": "Tu banda sonora de diciembre",
       "mensaje": "Te he hecho una lista de canciones para que este mes suene a nosotros. Escúchala cuando quieras, y sobre todo cuando me eches de menos.",
       "enlace": "https://open.spotify.com/playlist/7vtuVikAbUcQYzWvFUetS3?si=RYZEcZQOQSiWPO4ZGHhR-w",
-      "textoEnlace": "Bichillo´s List"
+      "textoEnlace": "Bichillo's List"
     },
     "3": {
       "titulo": "Nuestra foto favorita",
-      "mensaje": "Esta es mi foto favorita de los dos. Que decir de este día, fuí sin conocer a nadie más que tú y me lo pasé increíble, sabía que solo estar contigo era suficiente. Encima verte tan espectacular y hermosa. Se puede ver en mis ojos lo que te amo.",
+      "mensaje": "Esta es mi foto favorita de los dos. Qué decir de este día: fui sin conocer a nadie más que tú y me lo pasé increíble, sabía que solo estar contigo era suficiente. Encima verte tan espectacular y hermosa. Se puede ver en mis ojos lo que te amo.",
       "imagen": "./img/dia3.jpeg"
     },
     "4": {
       "titulo": "Un detallito",
-      "mensaje": "Hoy estas de camino a Málaga y que mejor manera de llegar que con un detallito. Solo tienes que presentarme el vale cuando llegues. Que te dé calorcito este invierno.",
+      "mensaje": "Hoy estás de camino a Málaga, y qué mejor manera de llegar que con un detallito. Solo tienes que presentarme el vale cuando llegues. Que te dé calorcito este invierno.",
       "imagen": "./img/dia4.jpg"
     },
     "5": {
@@ -35,7 +35,7 @@
     },
     "6": {
       "titulo": "Acertijo",
-      "mensaje": "Pasado mañana te espera un detalle. Aquí va tu pista: Tengo hojas, pero no soy un arbol. Guardo secretos y no tengo boca. Y aunque paso los días contigo, solo hablo cuando tú hablas. ¿Lo adivinas?"
+      "mensaje": "Pasado mañana te espera un detalle. Aquí va tu pista: Tengo hojas, pero no soy un árbol. Guardo secretos y no tengo boca. Y aunque paso los días contigo, solo hablo cuando tú hablas. ¿Lo adivinas?"
     },
     "7": {
       "titulo": "Vale por…",
@@ -48,7 +48,7 @@
     },
     "9": {
       "titulo": "Fotomatón",
-      "mensaje": "He juntado unas cuantas fotos de los momentos que hemos estado juntos estilo fotomatón, espero que te guste😄",
+      "mensaje": "He juntado unas cuantas fotos de los momentos que hemos estado juntos estilo fotomatón. Espero que te guste😄",
       "imagen": "./img/dia9.jpg"
     },
     "10": {
@@ -58,14 +58,14 @@
       "textoEnlace": "Escuchar cuando lo necesites"
     },
     "11": {
-      "titulo": "Esta canción es para tí",
-      "mensaje": "Esta canción te la dedico, creo expresa muy bien lo que siento por tí, me gusta todo de mi niña.",
+      "titulo": "Esta canción es para ti",
+      "mensaje": "Esta canción te la dedico, creo que expresa muy bien lo que siento por ti. Me gusta todo de mi niña.",
       "enlace": "https://open.spotify.com/intl-es/track/3U4isOIWM3VvDubwSI3y7a?si=fe750ad7d1324a6d",
       "textoEnlace": "Escuchar la canción"
     },
     "12": {
       "titulo": "Hoy te dedico una frase",
-      "mensaje": "Me has enseñado lo que es amar a alguien de verdad. Cuando te miro desarreglada, enfadada, triste, se que eres tú. Y de eso se trata, he entendido que quiero compartir mi vida contigo, quiero ser feliz a tu lado pero sobre todo estar ahi cuando todo vaya mal, quiero que me acompañes en mis defectos y virtudes, cuando no soy suficiente y cuando si. Me he dado cuenta que te amo y para mi eso significa elegirte todos los días, en los buenos y sobre todo en los malos "
+      "mensaje": "Me has enseñado lo que es amar a alguien de verdad. Cuando te miro desarreglada, enfadada, triste, sé que eres tú. Y de eso se trata: he entendido que quiero compartir mi vida contigo, quiero ser feliz a tu lado, pero sobre todo estar ahí cuando todo vaya mal, quiero que me acompañes en mis defectos y virtudes, cuando no soy suficiente y cuando sí. Me he dado cuenta de que te amo, y para mí eso significa elegirte todos los días, en los buenos y sobre todo en los malos."
     },
     "13": {
       "titulo": "Ábrelo cuando tengas un mal día",
@@ -80,15 +80,15 @@
     },
     "15": {
       "titulo": "Para picar",
-      "mensaje": "Hoy toca algo rico: Con toda mi aprobación comprate lo que sea que te apetezca o cógelo de la despensa. No te lo comas todo de golpe (o sí)."
+      "mensaje": "Hoy toca algo rico: con toda mi aprobación, cómprate lo que sea que te apetezca o cógelo de la despensa. No te lo comas todo de golpe (o sí)."
     },
     "16": {
       "titulo": "Un reto divertido",
-      "mensaje": "Hoy he pensado en proponerte un reto, ya que te gusta mucho hacer fotos y a mi que me las mandes quiero que todo lo que veas durante este dia que sea azul, el cielo, lo que te pones, etc, le hagas una foto y luego haces un colage"
+      "mensaje": "Hoy he pensado en proponerte un reto: ya que te gusta mucho hacer fotos, y a mí que me las mandes, quiero que a todo lo que veas durante este día que sea azul (el cielo, lo que te pones, etc.) le hagas una foto y luego hagas un collage."
     },
     "17": {
       "titulo": "Foto😉",
-      "mensaje": "Porque no meter tambien fotos mías y estas estan echas especialmente para que te gusten",
+      "mensaje": "¿Por qué no meter también fotos mías? Y estas están hechas especialmente para que te gusten.",
       "imagen": "./img/dia17.jpg"
     },
     "18": {
@@ -98,7 +98,7 @@
     },
     "19": {
       "titulo": "Para que no se te olvide",
-      "mensaje": "Eres la niña más trabajadora y capaz que he conocido. Sobre todo un ejemplo a seguir, por tu manera de ser, tus valores, tu manera de ver la vida. Admiración y orgullo es lo que siento por tí"
+      "mensaje": "Eres la niña más trabajadora y capaz que he conocido. Sobre todo un ejemplo a seguir, por tu manera de ser, tus valores, tu manera de ver la vida. Admiración y orgullo es lo que siento por ti."
     },
     "20": {
       "titulo": "Nuestros momentos",
@@ -114,7 +114,7 @@
     },
     "22": {
       "titulo": "Un vale especial",
-      "mensaje": "Por supuesto no podía faltar un vale para lo que sea que quieras pedir, ya como lo usas queda en tus manos😘.",
+      "mensaje": "Por supuesto no podía faltar un vale para lo que sea que quieras pedir, ya cómo lo usas queda en tus manos😘.",
       "imagen": "./img/dia22.jpg"
     },
     "23": {
