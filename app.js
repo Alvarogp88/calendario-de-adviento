@@ -11,6 +11,18 @@
   var rejilla = document.getElementById("rejilla");
   var modal = document.getElementById("modal");
   var toast = document.getElementById("toast");
+  var galeria = document.getElementById("carta-galeria");
+  var galeriaVisor = galeria.querySelector(".galeria-visor");
+  var cartaImagen = document.getElementById("carta-imagen");
+  var btnAnt = document.getElementById("galeria-ant");
+  var btnSig = document.getElementById("galeria-sig");
+  var galeriaPie = document.getElementById("galeria-pie");
+  var galeriaPuntos = document.getElementById("galeria-puntos");
+  var galeriaContador = document.getElementById("galeria-contador");
+
+  var galeriaLista = [];
+  var galeriaIndice = 0;
+  var galeriaTitulo = "";
 
   // ---------- Fecha en España ----------
   // ?fecha=2026-12-05 simula ese día (para probar). ?todo=1 desbloquea todo.
@@ -66,15 +78,71 @@
     return Math.round((objetivo - hoy) / 86400000);
   }
 
+  function mostrarImagen(indice) {
+    if (!galeriaLista.length) return;
+    galeriaIndice = (indice + galeriaLista.length) % galeriaLista.length;
+    cartaImagen.onerror = function () {
+      if (galeriaLista.length <= 1) galeria.hidden = true;
+    };
+    cartaImagen.src = encodeURI(galeriaLista[galeriaIndice]);
+    cartaImagen.alt = galeriaLista.length > 1
+      ? galeriaTitulo + " (" + (galeriaIndice + 1) + " de " + galeriaLista.length + ")"
+      : galeriaTitulo;
+
+    if (galeriaLista.length > 1) {
+      galeriaContador.textContent = (galeriaIndice + 1) + " / " + galeriaLista.length;
+      var puntos = galeriaPuntos.children;
+      for (var i = 0; i < puntos.length; i++) {
+        var activo = i === galeriaIndice;
+        puntos[i].classList.toggle("activo", activo);
+        if (activo) puntos[i].setAttribute("aria-current", "true");
+        else puntos[i].removeAttribute("aria-current");
+      }
+      var siguiente = new Image();
+      siguiente.src = encodeURI(galeriaLista[(galeriaIndice + 1) % galeriaLista.length]);
+    }
+  }
+
   function abrirCarta(n, info) {
     document.getElementById("carta-dia").textContent = "Día " + n;
     document.getElementById("carta-titulo").textContent = info.titulo || "Sorpresa";
     document.getElementById("carta-mensaje").textContent = info.mensaje || "";
 
-    var img = document.getElementById("carta-imagen");
-    img.onerror = function () { img.hidden = true; };
-    if (info.imagen) { img.src = info.imagen; img.alt = info.titulo || ""; img.hidden = false; }
-    else { img.hidden = true; img.removeAttribute("src"); }
+    var origen = Array.isArray(info.imagenes)
+      ? info.imagenes
+      : (Array.isArray(info.imagen) ? info.imagen : (info.imagen ? [info.imagen] : []));
+    galeriaLista = origen.filter(function (u) {
+      return typeof u === "string" && u.trim() && u.indexOf("{{") === -1;
+    });
+    galeriaTitulo = info.titulo || "Sorpresa";
+    galeriaIndice = 0;
+    galeriaPuntos.innerHTML = "";
+
+    if (galeriaLista.length > 0) {
+      var multiple = galeriaLista.length > 1;
+      galeria.classList.toggle("multiple", multiple);
+      btnAnt.hidden = !multiple;
+      btnSig.hidden = !multiple;
+      galeriaPie.hidden = !multiple;
+      if (multiple) {
+        galeriaLista.forEach(function (_, i) {
+          var punto = document.createElement("button");
+          punto.type = "button";
+          punto.className = "galeria-punto";
+          punto.setAttribute("aria-label", "Ir a la foto " + (i + 1));
+          punto.addEventListener("click", function () {
+            mostrarImagen(i);
+          });
+          galeriaPuntos.appendChild(punto);
+        });
+      }
+      galeria.hidden = false;
+      mostrarImagen(0);
+    } else {
+      galeria.hidden = true;
+      galeria.classList.remove("multiple");
+      cartaImagen.removeAttribute("src");
+    }
 
     var enlace = document.getElementById("carta-enlace");
     var caja = document.getElementById("carta-medio");
@@ -105,6 +173,7 @@
     }
 
     modal.hidden = false;
+    modal.querySelector(".carta").scrollTop = 0;
     modal.querySelector(".cerrar").focus();
   }
 
@@ -165,13 +234,45 @@
     var caja = document.getElementById("carta-medio");
     caja.innerHTML = "";
     caja.hidden = true;
+    galeriaLista = [];
+    galeriaIndice = 0;
+    galeria.hidden = true;
+    cartaImagen.removeAttribute("src");
   }
+
+  btnAnt.addEventListener("click", function () {
+    if (galeriaLista.length > 1) mostrarImagen(galeriaIndice - 1);
+  });
+  btnSig.addEventListener("click", function () {
+    if (galeriaLista.length > 1) mostrarImagen(galeriaIndice + 1);
+  });
+
+  var toqueX = 0;
+  var toqueY = 0;
+  galeriaVisor.addEventListener("touchstart", function (e) {
+    if (e.touches.length) {
+      toqueX = e.touches[0].clientX;
+      toqueY = e.touches[0].clientY;
+    }
+  }, { passive: true });
+  galeriaVisor.addEventListener("touchend", function (e) {
+    if (galeriaLista.length > 1 && e.changedTouches.length) {
+      var dx = e.changedTouches[0].clientX - toqueX;
+      var dy = e.changedTouches[0].clientY - toqueY;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+        mostrarImagen(dx < 0 ? galeriaIndice + 1 : galeriaIndice - 1);
+      }
+    }
+  }, { passive: true });
 
   modal.addEventListener("click", function (e) {
     if (e.target.hasAttribute("data-cerrar")) cerrarCarta();
   });
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && !modal.hidden) cerrarCarta();
+    if (modal.hidden) return;
+    if (e.key === "Escape") cerrarCarta();
+    else if (e.key === "ArrowLeft" && galeriaLista.length > 1) mostrarImagen(galeriaIndice - 1);
+    else if (e.key === "ArrowRight" && galeriaLista.length > 1) mostrarImagen(galeriaIndice + 1);
   });
 
   function pintar(datos) {

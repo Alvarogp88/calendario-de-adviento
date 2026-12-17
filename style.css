@@ -119,7 +119,61 @@ main { position: relative; z-index: 1; }
 @keyframes abrir { from { opacity: 0; transform: scale(.6) rotate(-6deg); } to { opacity: 1; transform: none; } }
 .carta-dia { margin: 0; text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; color: #a8566f; font-weight: 700; }
 .carta h2 { font-family: "Dancing Script", cursive; font-size: 2.2rem; margin: 4px 0 16px; color: var(--fondo-2); }
-.carta img { width: 100%; border-radius: 12px; margin-bottom: 16px; }
+.carta img { width: 100%; border-radius: 12px; display: block; }
+.galeria { margin: 0 0 16px; }
+.galeria[hidden] { display: none; }
+.galeria-visor { position: relative; border-radius: 12px; overflow: hidden; }
+.galeria.multiple .galeria-visor { background: #f3dfe5; }
+.galeria.multiple img { max-height: 60vh; object-fit: contain; margin: 0 auto; }
+.galeria-btn {
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(59, 10, 30, .62);
+  color: var(--crema);
+  font-size: 1.7rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  padding: 0 0 2px;
+  cursor: pointer;
+  transition: background .2s ease, transform .15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.galeria-btn[hidden] { display: none; }
+.galeria-btn.anterior { left: 8px; }
+.galeria-btn.siguiente { right: 8px; }
+.galeria-btn:hover { background: rgba(122, 31, 61, .88); }
+.galeria-btn:active { transform: translateY(-50%) scale(.94); }
+.galeria-btn:focus-visible { outline: 3px solid var(--dorado); outline-offset: 2px; }
+.galeria-pie {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.galeria-pie[hidden] { display: none; }
+.galeria-puntos { display: flex; align-items: center; gap: 6px; }
+.galeria-punto {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--rosa);
+  cursor: pointer;
+  transition: transform .2s ease, background .2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.galeria-punto.activo { background: var(--fondo-2); transform: scale(1.3); }
+.galeria-punto:focus-visible { outline: 2px solid var(--dorado); outline-offset: 2px; }
+.galeria-contador { font-size: .82rem; font-weight: 700; color: #a8566f; }
 .carta-mensaje { white-space: pre-line; line-height: 1.6; font-size: 1.05rem; margin: 0 0 16px; }
 .cerrar { position: absolute; top: 8px; right: 12px; border: 0; background: none; font-size: 2rem; line-height: 1; color: #a8566f; cursor: pointer; }
 .boton { display: inline-block; padding: 10px 20px; border-radius: 999px; background: var(--fondo-2); color: var(--crema); text-decoration: none; font-weight: 700; }
@@ -152,4 +206,5 @@ main { position: relative; z-index: 1; }
 
 @media (prefers-reduced-motion: reduce) {
   .casilla.hoy, .corazones span, .carta { animation: none; }
+  .galeria-btn, .galeria-punto { transition: none; }
 }
