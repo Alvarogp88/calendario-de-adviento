@@ -129,11 +129,95 @@
       "imagen": "./img/dia22.jpg"
     },
     "23": {
-      "titulo": "Mañana…",
-      "mensaje": "Aquí tienes un pequeño tráiler de lo que pasará mañana. Mira bien los detalles.",
-      "tipo": "video",
-      "enlace": "{{ENLACE_VIDEO_TRAILER_DIA_23}}",
-      "textoEnlace": "Ver el tráiler"
+      "titulo": "El gran test de nuestro diciembre",
+      "mensaje": "Antes de abrir mañana la última casilla, toca repasar estos 22 días juntos. Son 10 preguntas… ¡a ver cuánto te acuerdas, mi Bichillo! 😉",
+      "cuestionario": {
+        "preguntas": [
+          {
+            "pregunta": "¿Cual es mi apodo favorito para tí?",
+            "opciones": [
+              "Mi ñina",
+              "Mi Bichillo❤️‍🩹",
+              "Mi princesa",
+              "Mi amor"
+            ],
+            "correcta": 2,
+            "comentario": "¡Empezamos fácil, mi Bichillo! ❤️‍🩹"
+          },
+          {
+            "pregunta": "¿Cual es mi plato favorito?",
+            "opciones": [
+              "Solomillo wellington",
+              "Pasta carbonara",
+              "Hamburguesa",
+              "Carrillera"
+            ],
+            "correcta": 1,
+            "comentario": "Efectivamente Solomillo"
+          },
+          {
+            "pregunta": "Que te digo siempre que me encanta de ti(aunque son todas hay una que mas jejej)",
+            "opciones": [
+              "Tus ojos ",
+              "Tu pelo",
+              "Tu sonrisa",
+              "Lo mucho que hablas"
+            ],
+            "correcta": 3,
+            "comentario": "Muy bien, tu sonrisa"
+          },
+          {
+            "pregunta": "¿Hay algo que me vuelve loco que es?",
+            "opciones": [
+              "Tu culo",
+              "Tus hombros",
+              "Tu cuello",
+              "Tus manos"
+            ],
+            "correcta": 3,
+            "comentario": "No podía ser de otra manera tu cuello"
+          },
+          {
+            "pregunta": "¿Quien dijo primero te Quiero y Te amo?",
+            "opciones": [
+              "Angela y Alvaro",
+              "Alvaro y Angela",
+              "A la vez",
+              "No me acuerdo"
+            ],
+            "correcta": 1,
+            "comentario": "No se si te acordabs de estas jejejeje"
+          },
+          {
+            "pregunta": "¿Que dije la primera vez que te hablé?",
+            "opciones": [
+              "Hola que tal?",
+              "En la vida soy tu peluche",
+              "Pero que niña más guapa",
+              "Me llamo Álvaro encantado"
+            ],
+            "correcta": 2,
+            "comentario": "Debes de admitir que fui original"
+          },
+          {
+            "pregunta": "Cual fue el primero regalo/detalle que te hice?",
+            "opciones": [
+              "Rotuladores",
+              "Una carta",
+              "Flores",
+              "Calendario"
+            ],
+            "correcta": 3,
+            "comentario": "Genial, primero de muchos"
+          }
+          
+        ],
+        "final": {
+          "alto": "¡Matrícula de honor! Te sabes nuestro diciembre de memoria. Mándame tu puntuación por WhatsApp… y prepárate, que mañana llega la casilla más especial de todas. Te amo ❤️‍🩹",
+          "medio": "¡Muy bien, mi amor! Se nota que has disfrutado cada detalle de estos días. Mándame tu resultado y ve preparándote para mañana, que toca la gran sorpresa final ✨",
+          "bajo": "Da igual la nota: lo mejor es haber vivido todos estos días contigo (y ya tienes excusa para repasar las casillas 😄). Mándame tu puntuación y descansa, que mañana llega el día 24 ❤️"
+        }
+      }
     },
     "24": {
       "titulo": "Feliz Nochebuena, {{APODO}}",

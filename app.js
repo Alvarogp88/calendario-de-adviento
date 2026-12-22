@@ -19,6 +19,7 @@
   var galeriaPie = document.getElementById("galeria-pie");
   var galeriaPuntos = document.getElementById("galeria-puntos");
   var galeriaContador = document.getElementById("galeria-contador");
+  var cartaQuiz = document.getElementById("carta-quiz");
 
   var galeriaLista = [];
   var galeriaIndice = 0;
@@ -144,6 +145,13 @@
       cartaImagen.removeAttribute("src");
     }
 
+    cartaQuiz.innerHTML = "";
+    cartaQuiz.hidden = true;
+    if (info.cuestionario && Array.isArray(info.cuestionario.preguntas) && info.cuestionario.preguntas.length > 0) {
+      montarCuestionario(info.cuestionario);
+      cartaQuiz.hidden = false;
+    }
+
     var enlace = document.getElementById("carta-enlace");
     var caja = document.getElementById("carta-medio");
     caja.innerHTML = "";
@@ -175,6 +183,160 @@
     modal.hidden = false;
     modal.querySelector(".carta").scrollTop = 0;
     modal.querySelector(".cerrar").focus();
+  }
+
+  // ---------- Cuestionario interactivo ----------
+  function montarCuestionario(quiz) {
+    var preguntas = quiz.preguntas;
+    var total = preguntas.length;
+    var indice = 0;
+    var aciertos = 0;
+
+    function crearCabecera(etiquetaIzq, porcentaje) {
+      var cabecera = document.createElement("div");
+      cabecera.className = "quiz-cabecera";
+
+      var progreso = document.createElement("span");
+      progreso.textContent = etiquetaIzq;
+
+      var marcador = document.createElement("span");
+      marcador.textContent = "Aciertos: " + aciertos;
+
+      cabecera.appendChild(progreso);
+      cabecera.appendChild(marcador);
+
+      var barra = document.createElement("div");
+      barra.className = "quiz-barra";
+      var relleno = document.createElement("div");
+      relleno.className = "quiz-barra-relleno";
+      relleno.style.width = porcentaje + "%";
+      barra.appendChild(relleno);
+
+      return { cabecera: cabecera, barra: barra, marcador: marcador, relleno: relleno };
+    }
+
+    function pintarPregunta() {
+      var p = preguntas[indice];
+      var respondida = false;
+      cartaQuiz.innerHTML = "";
+
+      var top = crearCabecera("Pregunta " + (indice + 1) + " de " + total, Math.round((indice / total) * 100));
+      cartaQuiz.appendChild(top.cabecera);
+      cartaQuiz.appendChild(top.barra);
+
+      var titulo = document.createElement("p");
+      titulo.className = "quiz-pregunta";
+      titulo.textContent = p.pregunta || "";
+      cartaQuiz.appendChild(titulo);
+
+      var lista = document.createElement("div");
+      lista.className = "quiz-opciones";
+      var botones = [];
+      var opciones = Array.isArray(p.opciones) ? p.opciones : [];
+
+      opciones.forEach(function (texto, i) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "quiz-opcion";
+        btn.textContent = texto;
+        btn.addEventListener("click", function () {
+          if (respondida) return;
+          respondida = true;
+          var esCorrecta = i === p.correcta;
+          if (esCorrecta) aciertos += 1;
+
+          botones.forEach(function (b, j) {
+            b.disabled = true;
+            if (j === p.correcta) b.classList.add("correcta");
+          });
+          if (!esCorrecta) btn.classList.add("incorrecta");
+
+          top.marcador.textContent = "Aciertos: " + aciertos;
+          top.relleno.style.width = Math.round(((indice + 1) / total) * 100) + "%";
+
+          var feedback = document.createElement("p");
+          feedback.className = "quiz-feedback";
+          feedback.textContent = (esCorrecta ? "¡Correcto! " : "¡Casi! ") + (p.comentario || "");
+          cartaQuiz.appendChild(feedback);
+
+          var acciones = document.createElement("div");
+          acciones.className = "quiz-acciones";
+          var siguiente = document.createElement("button");
+          siguiente.type = "button";
+          siguiente.className = "boton";
+          siguiente.textContent = indice + 1 < total ? "Siguiente pregunta →" : "Ver resultado ✨";
+          siguiente.addEventListener("click", function () {
+            if (indice + 1 < total) {
+              indice += 1;
+              pintarPregunta();
+            } else {
+              pintarResultado();
+            }
+          });
+          acciones.appendChild(siguiente);
+          cartaQuiz.appendChild(acciones);
+        });
+        botones.push(btn);
+        lista.appendChild(btn);
+      });
+
+      cartaQuiz.appendChild(lista);
+    }
+
+    function pintarResultado() {
+      cartaQuiz.innerHTML = "";
+      var top = crearCabecera("¡Completado!", 100);
+      cartaQuiz.appendChild(top.cabecera);
+      cartaQuiz.appendChild(top.barra);
+
+      var final = quiz.final || {};
+      var emoji = "😘";
+      var mensaje = final.bajo || "Da igual la nota: me encanta compartir cada día contigo. Mañana llega el gran final.";
+      if (aciertos >= 9) {
+        emoji = "🏆";
+        mensaje = final.alto || "¡Matrícula de honor! Te conoces nuestro diciembre de memoria. Mañana llega la gran sorpresa final.";
+      } else if (aciertos >= 6) {
+        emoji = "💖";
+        mensaje = final.medio || "¡Muy bien! Se nota que prestas atención a cada detalle. Mañana te espera la última casilla.";
+      }
+
+      var caja = document.createElement("div");
+      caja.className = "quiz-resultado";
+
+      var elEmoji = document.createElement("p");
+      elEmoji.className = "quiz-emoji";
+      elEmoji.setAttribute("aria-hidden", "true");
+      elEmoji.textContent = emoji;
+
+      var nota = document.createElement("p");
+      nota.className = "quiz-nota";
+      nota.textContent = aciertos + " / " + total;
+
+      var resumen = document.createElement("p");
+      resumen.className = "quiz-resumen";
+      resumen.textContent = mensaje;
+
+      var acciones = document.createElement("div");
+      acciones.className = "quiz-acciones";
+      var reintentar = document.createElement("button");
+      reintentar.type = "button";
+      reintentar.className = "boton";
+      reintentar.textContent = "Volver a jugar";
+      reintentar.addEventListener("click", function () {
+        indice = 0;
+        aciertos = 0;
+        pintarPregunta();
+      });
+      acciones.appendChild(reintentar);
+
+      caja.appendChild(elEmoji);
+      caja.appendChild(nota);
+      caja.appendChild(resumen);
+      caja.appendChild(acciones);
+      cartaQuiz.appendChild(caja);
+    }
+
+    pintarPregunta();
   }
 
   // ---------- Audio y vídeo ----------
@@ -234,6 +396,8 @@
     var caja = document.getElementById("carta-medio");
     caja.innerHTML = "";
     caja.hidden = true;
+    cartaQuiz.innerHTML = "";
+    cartaQuiz.hidden = true;
     galeriaLista = [];
     galeriaIndice = 0;
     galeria.hidden = true;
