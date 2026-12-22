@@ -141,7 +141,7 @@
               "Mi princesa",
               "Mi amor"
             ],
-            "correcta": 2,
+            "correcta": 1,
             "comentario": "¡Empezamos fácil, mi Bichillo! ❤️‍🩹"
           },
           {
@@ -152,7 +152,7 @@
               "Hamburguesa",
               "Carrillera"
             ],
-            "correcta": 1,
+            "correcta": 0,
             "comentario": "Efectivamente Solomillo"
           },
           {
@@ -163,7 +163,7 @@
               "Tu sonrisa",
               "Lo mucho que hablas"
             ],
-            "correcta": 3,
+            "correcta": 2,
             "comentario": "Muy bien, tu sonrisa"
           },
           {
@@ -174,7 +174,7 @@
               "Tu cuello",
               "Tus manos"
             ],
-            "correcta": 3,
+            "correcta": 2,
             "comentario": "No podía ser de otra manera tu cuello"
           },
           {
@@ -185,7 +185,7 @@
               "A la vez",
               "No me acuerdo"
             ],
-            "correcta": 1,
+            "correcta": 0,
             "comentario": "No se si te acordabs de estas jejejeje"
           },
           {
@@ -196,7 +196,7 @@
               "Pero que niña más guapa",
               "Me llamo Álvaro encantado"
             ],
-            "correcta": 2,
+            "correcta": 1,
             "comentario": "Debes de admitir que fui original"
           },
           {
@@ -207,7 +207,7 @@
               "Flores",
               "Calendario"
             ],
-            "correcta": 3,
+            "correcta": 1,
             "comentario": "Genial, primero de muchos"
           }
           
