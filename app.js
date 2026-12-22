@@ -292,10 +292,11 @@
       var final = quiz.final || {};
       var emoji = "😘";
       var mensaje = final.bajo || "Da igual la nota: me encanta compartir cada día contigo. Mañana llega el gran final.";
-      if (aciertos >= 9) {
+      var proporcion = total > 0 ? aciertos / total : 0;
+      if (proporcion >= 0.85) {
         emoji = "🏆";
         mensaje = final.alto || "¡Matrícula de honor! Te conoces nuestro diciembre de memoria. Mañana llega la gran sorpresa final.";
-      } else if (aciertos >= 6) {
+      } else if (proporcion >= 0.55) {
         emoji = "💖";
         mensaje = final.medio || "¡Muy bien! Se nota que prestas atención a cada detalle. Mañana te espera la última casilla.";
       }
