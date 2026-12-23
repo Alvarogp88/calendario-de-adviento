@@ -175,6 +175,32 @@ main { position: relative; z-index: 1; }
 .galeria-punto:focus-visible { outline: 2px solid var(--dorado); outline-offset: 2px; }
 .galeria-contador { font-size: .82rem; font-weight: 700; color: #a8566f; }
 .carta-mensaje { white-space: pre-line; line-height: 1.6; font-size: 1.05rem; margin: 0 0 16px; }
+.carta-papel {
+  margin: 0 0 16px;
+  padding: 20px 18px;
+  border-radius: 12px;
+  background: #fffdf9;
+  border: 1px solid rgba(168, 86, 111, .22);
+  border-top: 3px solid var(--dorado);
+  box-shadow: 0 4px 14px rgba(58, 20, 36, .08);
+  text-align: left;
+  white-space: pre-line;
+  line-height: 1.7;
+  font-size: .98rem;
+  color: var(--texto);
+}
+.carta-papel[hidden] { display: none; }
+.carta.imagen-grande { width: min(100%, 760px); padding: 28px 18px 22px; }
+.carta.imagen-grande .galeria img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(58, 20, 36, .18);
+}
+@media (max-width: 540px) {
+  .modal.imagen-grande { padding: 8px; }
+  .carta.imagen-grande { max-height: calc(100vh - 16px); padding: 24px 10px 16px; }
+}
 .cerrar { position: absolute; top: 8px; right: 12px; border: 0; background: none; font-size: 2rem; line-height: 1; color: #a8566f; cursor: pointer; }
 .boton { display: inline-block; padding: 10px 20px; border: 0; border-radius: 999px; background: var(--fondo-2); color: var(--crema); text-decoration: none; font: inherit; font-weight: 700; cursor: pointer; }
 .boton[hidden] { display: none; }

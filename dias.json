@@ -221,7 +221,11 @@
     },
     "24": {
       "titulo": "Feliz Nochebuena, Bichillo❤️",
-      "mensaje": "Que mejor manera de terminar este calendario que con una carta(sé que te gustan mucho) Te quiero."
+      "mensaje": "Que mejor manera de terminar este calendario que con una carta (sé que te gustan mucho). Te quiero.",
+      "imagen": "./img/dia24.png",
+      "imagenGrande": true,
+      "enlace": "./img/dia24.png",
+      "textoEnlace": "Ver carta en tamaño completo"
     }
   }
 }

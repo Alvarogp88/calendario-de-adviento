@@ -10,6 +10,7 @@
 
   var rejilla = document.getElementById("rejilla");
   var modal = document.getElementById("modal");
+  var cartaModal = modal.querySelector(".carta");
   var toast = document.getElementById("toast");
   var galeria = document.getElementById("carta-galeria");
   var galeriaVisor = galeria.querySelector(".galeria-visor");
@@ -20,6 +21,7 @@
   var galeriaPuntos = document.getElementById("galeria-puntos");
   var galeriaContador = document.getElementById("galeria-contador");
   var cartaQuiz = document.getElementById("carta-quiz");
+  var cartaPapel = document.getElementById("carta-papel");
 
   var galeriaLista = [];
   var galeriaIndice = 0;
@@ -145,6 +147,15 @@
       cartaImagen.removeAttribute("src");
     }
 
+    var textoCarta = typeof info.carta === "string" ? info.carta.trim() : "";
+    if (textoCarta && textoCarta.indexOf("{{") === -1) {
+      cartaPapel.textContent = textoCarta;
+      cartaPapel.hidden = false;
+    } else {
+      cartaPapel.textContent = "";
+      cartaPapel.hidden = true;
+    }
+
     cartaQuiz.innerHTML = "";
     cartaQuiz.hidden = true;
     if (info.cuestionario && Array.isArray(info.cuestionario.preguntas) && info.cuestionario.preguntas.length > 0) {
@@ -180,8 +191,12 @@
       }
     }
 
+    var modoGrande = Boolean(info.imagenGrande);
+    modal.classList.toggle("imagen-grande", modoGrande);
+    cartaModal.classList.toggle("imagen-grande", modoGrande);
+
     modal.hidden = false;
-    modal.querySelector(".carta").scrollTop = 0;
+    cartaModal.scrollTop = 0;
     modal.querySelector(".cerrar").focus();
   }
 
@@ -394,11 +409,15 @@
   // Al cerrar se vacía el reproductor para que deje de sonar.
   function cerrarCarta() {
     modal.hidden = true;
+    modal.classList.remove("imagen-grande");
+    cartaModal.classList.remove("imagen-grande");
     var caja = document.getElementById("carta-medio");
     caja.innerHTML = "";
     caja.hidden = true;
     cartaQuiz.innerHTML = "";
     cartaQuiz.hidden = true;
+    cartaPapel.textContent = "";
+    cartaPapel.hidden = true;
     galeriaLista = [];
     galeriaIndice = 0;
     galeria.hidden = true;
